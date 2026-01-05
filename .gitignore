@@ -1,0 +1,50 @@
+# Build and binary output
+/build/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+
+# CMake and Make
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and editor files
+*.swp
+*.swo
+*.swn
+*~
+*.bak
+*.tmp
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.pid
+*.seed
+
+# Backup and generated files
+*.old
+*.orig
+*.rej
+
+# Exclude third-party licenses (if not modified)
+!/licenses/
+
+# Exclude external dependencies
+extern/
+
+# Exclude test output
+/test-output/
+
+# Exclude binaries
+rinpool-proxy
