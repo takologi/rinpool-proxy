@@ -1,3 +1,9 @@
+## Attention! 
+*There is a follow-up project that performs the same task while being much more universal and versatile. No dependency on a single hash algo, the hashing is taken from the coin's core (as long as it is a bitcoin/litecoin fork), regex decorators included - see [stratum-proxy](github.com/takologi/stratum-proxy). Of course it supporst Rincoin but many others. No coding should be necessary to plug a new UTXO coin.*
+
+*This project has been left here for anyone that likes its simplicity. Otherwise try [stratum-proxy](github.com/takologi/stratum-proxy) instead.*
+
+
 # rinpool-proxy
 
 `rinpool-proxy` is a small **developer-focused** TCP Stratum proxy, a helper tool for developers of miners or pools for the Rincoin project.
